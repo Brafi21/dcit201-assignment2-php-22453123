@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-// Name: [Your Full Name]
+// Name: Brafi Banabas
 // Student ID: 22453123
 // Question: 2 - Inheritance Testing
 

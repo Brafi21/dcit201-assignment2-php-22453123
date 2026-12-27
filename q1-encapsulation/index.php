@@ -17,7 +17,11 @@ function showResult(string $label, bool $actual, bool $expected): void
 $record = new StudentRecord('22453123', ' Brafi Banabas ');
 echo "Student: {$record->getName()} ({$record->studentId})" . PHP_EOL;
 echo "Empty average: {$record->getAverage()}" . PHP_EOL;
+<<<<<<< Updated upstream
 showResult('DCIT 201 added', $record->addScore('DCIT 201', 82), true);
+=======
+showResult('DCIT 201 added', $record->addScore)('DCIT 201', 82), true);
+>>>>>>> Stashed changes
 showResult('MATH 121 added', $record->addScore('MATH 121', 74), true);
 showResult('STAT 111 added', $record->addScore('STAT 111', 65), true);
 showResult('Score above 100', $record->addScore('DCIT 202', 101), false);
